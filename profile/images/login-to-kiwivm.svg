@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 290" width="800" height="290" role="img" aria-label="从客户区进 KiwiVM：三步" font-family="-apple-system, BlinkMacSystemFont, &quot;PingFang SC&quot;, &quot;Microsoft YaHei&quot;, &quot;Noto Sans CJK SC&quot;, sans-serif">
+<rect x="0" y="0" width="800" height="290" fill="#ffffff"/>
+<text x="24" y="38" font-size="20" font-weight="700" fill="#1f2328">从客户区进 KiwiVM：三步</text>
+<rect x="24" y="62" width="240" height="136" rx="8" fill="#f6f8fa" stroke="#d1d9e0" stroke-width="1"/>
+<text x="40" y="92" font-size="14" font-weight="700" fill="#0969da">第一步</text>
+<text x="40" y="120" font-size="17" font-weight="700" fill="#1f2328">登录客户区</text>
+<text x="40" y="150" font-size="14" fill="#59636e">主站右上角 Client Area</text>
+<text x="40" y="174" font-size="14" fill="#59636e">下单邮箱 + 客户区密码</text>
+<path d="M266 130 H272" stroke="#59636e" stroke-width="1.5" fill="none"/><path d="M278 130 l-7 -5 v10 z" fill="#59636e"/>
+<rect x="280" y="62" width="240" height="136" rx="8" fill="#f6f8fa" stroke="#d1d9e0" stroke-width="1"/>
+<text x="296" y="92" font-size="14" font-weight="700" fill="#0969da">第二步</text>
+<text x="296" y="120" font-size="17" font-weight="700" fill="#1f2328">找到这台 VPS</text>
+<text x="296" y="150" font-size="14" fill="#59636e">点 Services</text>
+<text x="296" y="174" font-size="14" fill="#59636e">点 VPS 右侧的齿轮</text>
+<path d="M522 130 H528" stroke="#59636e" stroke-width="1.5" fill="none"/><path d="M534 130 l-7 -5 v10 z" fill="#59636e"/>
+<rect x="536" y="62" width="240" height="136" rx="8" fill="#f6f8fa" stroke="#d1d9e0" stroke-width="1"/>
+<text x="552" y="92" font-size="14" font-weight="700" fill="#0969da">第三步</text>
+<text x="552" y="120" font-size="17" font-weight="700" fill="#1f2328">打开 KiwiVM</text>
+<text x="552" y="150" font-size="14" fill="#59636e">点 Open KiwiVM</text>
+<text x="552" y="174" font-size="14" fill="#59636e">进入主页面 Main controls</text>
+<rect x="24" y="220" width="752" height="52" rx="8" fill="#ffffff" stroke="#1a7f37" stroke-width="1.5"/>
+<text x="40" y="252" font-size="14" fill="#1f2328">从客户区进不用另外的密码；直接打开 KiwiVM 登录页，才要填 Server IP 和 KiwiVM Password</text>
+</svg>

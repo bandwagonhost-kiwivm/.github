@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 384" width="800" height="384" role="img" aria-label="KiwiVM 左侧菜单：三组里最常用的几项" font-family="-apple-system, BlinkMacSystemFont, &quot;PingFang SC&quot;, &quot;Microsoft YaHei&quot;, &quot;Noto Sans CJK SC&quot;, sans-serif">
+<rect x="0" y="0" width="800" height="384" fill="#ffffff"/>
+<text x="24" y="38" font-size="20" font-weight="700" fill="#1f2328">KiwiVM 左侧菜单：三组里最常用的几项</text>
+<rect x="24" y="62" width="240" height="300" rx="8" fill="#f6f8fa" stroke="#d1d9e0" stroke-width="1"/>
+<text x="40" y="92" font-size="17" font-weight="700" fill="#1f2328">日常管理</text>
+<text x="40" y="114" font-size="12" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, &quot;Liberation Mono&quot;, monospace" fill="#59636e">KiwiVM Admin Controls</text>
+<rect x="36" y="134" width="216" height="50" rx="6" fill="#ffffff" stroke="#d1d9e0" stroke-width="1"/>
+<text x="48" y="155" font-size="13" font-weight="700" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, &quot;Liberation Mono&quot;, monospace" fill="#0969da">Main controls</text>
+<text x="48" y="174" font-size="13" fill="#59636e">主页面、开关机、流量</text>
+<rect x="36" y="190" width="216" height="50" rx="6" fill="#ffffff" stroke="#d1d9e0" stroke-width="1"/>
+<text x="48" y="211" font-size="13" font-weight="700" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, &quot;Liberation Mono&quot;, monospace" fill="#0969da">Root shell</text>
+<text x="48" y="230" font-size="13" fill="#59636e">网页终端</text>
+<rect x="36" y="246" width="216" height="50" rx="6" fill="#ffffff" stroke="#d1d9e0" stroke-width="1"/>
+<text x="48" y="267" font-size="13" font-weight="700" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, &quot;Liberation Mono&quot;, monospace" fill="#0969da">Install new OS</text>
+<text x="48" y="286" font-size="13" fill="#59636e">重装系统，清空数据</text>
+<rect x="36" y="302" width="216" height="50" rx="6" fill="#ffffff" stroke="#d1d9e0" stroke-width="1"/>
+<text x="48" y="323" font-size="13" font-weight="700" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, &quot;Liberation Mono&quot;, monospace" fill="#0969da">Root password reset</text>
+<text x="48" y="342" font-size="13" fill="#59636e">生成新 root 密码</text>
+<rect x="280" y="62" width="240" height="300" rx="8" fill="#f6f8fa" stroke="#d1d9e0" stroke-width="1"/>
+<text x="296" y="92" font-size="17" font-weight="700" fill="#1f2328">安全和记录</text>
+<text x="296" y="114" font-size="12" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, &quot;Liberation Mono&quot;, monospace" fill="#59636e">Security &amp; Records</text>
+<rect x="292" y="134" width="216" height="50" rx="6" fill="#ffffff" stroke="#d1d9e0" stroke-width="1"/>
+<text x="304" y="155" font-size="13" font-weight="700" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, &quot;Liberation Mono&quot;, monospace" fill="#0969da">Detailed statistics</text>
+<text x="304" y="174" font-size="13" fill="#59636e">流量和带宽图表</text>
+<rect x="292" y="190" width="216" height="50" rx="6" fill="#ffffff" stroke="#d1d9e0" stroke-width="1"/>
+<text x="304" y="211" font-size="13" font-weight="700" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, &quot;Liberation Mono&quot;, monospace" fill="#0969da">Two-factor</text>
+<text x="304" y="230" font-size="13" fill="#59636e">两步验证</text>
+<rect x="292" y="246" width="216" height="50" rx="6" fill="#ffffff" stroke="#d1d9e0" stroke-width="1"/>
+<text x="304" y="267" font-size="13" font-weight="700" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, &quot;Liberation Mono&quot;, monospace" fill="#0969da">Audit log</text>
+<text x="304" y="286" font-size="13" fill="#59636e">登录和操作记录</text>
+<rect x="536" y="62" width="240" height="300" rx="8" fill="#f6f8fa" stroke="#d1d9e0" stroke-width="1"/>
+<text x="552" y="92" font-size="17" font-weight="700" fill="#1f2328">进阶功能</text>
+<text x="552" y="114" font-size="12" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, &quot;Liberation Mono&quot;, monospace" fill="#59636e">KiwiVM Extras</text>
+<rect x="548" y="134" width="216" height="50" rx="6" fill="#ffffff" stroke="#d1d9e0" stroke-width="1"/>
+<text x="560" y="155" font-size="13" font-weight="700" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, &quot;Liberation Mono&quot;, monospace" fill="#0969da">Migrate to another DC</text>
+<text x="560" y="174" font-size="13" fill="#59636e">迁移机房，IPv4 会变</text>
+<rect x="548" y="190" width="216" height="50" rx="6" fill="#ffffff" stroke="#d1d9e0" stroke-width="1"/>
+<text x="560" y="211" font-size="13" font-weight="700" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, &quot;Liberation Mono&quot;, monospace" fill="#0969da">Snapshots</text>
+<text x="560" y="230" font-size="13" fill="#59636e">快照，免费存 30 天</text>
+<rect x="548" y="246" width="216" height="50" rx="6" fill="#ffffff" stroke="#d1d9e0" stroke-width="1"/>
+<text x="560" y="267" font-size="13" font-weight="700" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, &quot;Liberation Mono&quot;, monospace" fill="#0969da">Backups</text>
+<text x="560" y="286" font-size="13" fill="#59636e">官方自动备份</text>
+<rect x="548" y="302" width="216" height="50" rx="6" fill="#ffffff" stroke="#d1d9e0" stroke-width="1"/>
+<text x="560" y="323" font-size="13" font-weight="700" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, &quot;Liberation Mono&quot;, monospace" fill="#0969da">API</text>
+<text x="560" y="342" font-size="13" fill="#59636e">VEID 和 API Key</text>
+</svg>
